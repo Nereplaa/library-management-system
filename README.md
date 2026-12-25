@@ -103,7 +103,13 @@ Testleri calistirmak icin:
 python -m pytest test_kutuphane.py -v
 ```
 
-## Lisans
+## Lisans ve Atıf
+
+Copyright (c) 2025 Alperen Yağmur. **Tüm hakları saklıdır.**
+
+Bu proje açık kaynak değildir. Yazılı izin olmadan kullanılamaz, kopyalanamaz, değiştirilemez, dağıtılamaz veya ticari amaçla kullanılamaz. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakın.
+
+İzin için [GitHub üzerinden](https://github.com/Nereplaa) iletişime geçin. Atıf: Alperen Yağmur, *library-management-system*, https://github.com/Nereplaa/library-management-system
 
 Bu proje egitim amaciyla gelistirilmistir.
 

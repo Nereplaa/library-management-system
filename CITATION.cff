@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Bu projeye atıf yaparken lütfen aşağıdaki bilgileri kullanın. / Please cite this project as below."
+type: software
+title: "library-management-system"
+authors:
+  - family-names: "Yağmur"
+    given-names: "Alperen"
+    alias: "Nereplaa"
+repository-code: "https://github.com/Nereplaa/library-management-system"
+license-url: "https://github.com/Nereplaa/library-management-system/blob/main/LICENSE"

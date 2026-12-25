@@ -1,8 +1,5 @@
 """
 Kütüphane Kitap Arama Sistemi
-Programlama Lab I - Proje 2
-Kocaeli Sağlık ve Teknoloji Üniversitesi
-2025-2026 Güz Dönemi
 """
 
 from datetime import datetime
@@ -1179,7 +1176,6 @@ if __name__ == "__main__":
     
     print("\n" + "=" * 60)
     print("     KUTUPHANE YONETIM SISTEMI")
-    print("     Programlama Lab I - Proje 2")
     print("=" * 60)
     
     # Flask ve templates kontrolü

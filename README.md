@@ -1,8 +1,5 @@
 # Kutuphane Kitap Arama Sistemi
 
-Programlama Lab I (BLM/YZM 217) - Proje 2
-Kocaeli Saglik ve Teknoloji Universitesi - 2025-2026 Guz Donemi
-
 ## Proje Hakkinda
 
 Python ve Flask ile gelistirilmis kapsamli bir kutuphane yonetim sistemi. Kitap ve uye yonetimi, arama algoritmalari, siralama algoritmalari ve web arayuzu icermektedir.
@@ -111,9 +108,7 @@ Bu proje açık kaynak değildir. Yazılı izin olmadan kullanılamaz, kopyalana
 
 İzin için [GitHub üzerinden](https://github.com/Nereplaa) iletişime geçin. Atıf: Alperen Yağmur, *library-management-system*, https://github.com/Nereplaa/library-management-system
 
-Bu proje egitim amaciyla gelistirilmistir.
-
 ## Gelistirici
 
-Kocaeli Saglik ve Teknoloji Universitesi - Programlama Lab I
+Alperen Yağmur
 # library-management-system
